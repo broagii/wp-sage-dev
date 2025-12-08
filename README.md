@@ -11,7 +11,7 @@
 
 ```env
 DB_NAME=bedrock
-DB_USER=root
+DB_USER=bedrock
 DB_PASSWORD=p@ssword
 DB_HOST=mysql
 
@@ -36,8 +36,9 @@ docker-compose up -d
 ```bash
 docker compose exec php bash
 
-cd web/app/themes/sage/
+composer install
 
+cd web/app/themes/sage/
 composer install
 
 wp acorn migrate --allow-root

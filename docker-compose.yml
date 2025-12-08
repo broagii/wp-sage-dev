@@ -22,8 +22,8 @@ services:
     command: --default-authentication-plugin=mysql_native_password
     environment:
       MYSQL_ROOT_PASSWORD: root
-      MYSQL_DATABASE: broa
-      MYSQL_USER: broa
+      MYSQL_DATABASE: bedrock
+      MYSQL_USER: bedrock
       MYSQL_PASSWORD: p@ssword
     ports:
       - "3306:3306"
