@@ -1,0 +1,14 @@
+@import "tailwindcss" theme(static);
+@source "../views/";
+@source "../../app/";
+
+@theme {
+    --color-primary: #3ac5c9;
+    --color-secondary: #313955;
+}
+
+@layer utilities {
+   .container {
+     @apply max-w-[1200px] p-5 mx-auto;
+   }
+}
