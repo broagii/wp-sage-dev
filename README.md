@@ -5,7 +5,7 @@
 - Node.js & Yarn (container đã có sẵn)
 - PHP >= 8.2
 
----
+
 
 ## **2. Cấu hình `.env`**
 
@@ -21,15 +21,15 @@ WP_SITEURL=http://localhost:8080/wp
 
 ```
 
----
 
-## **3. Docker Compose **
+
+## **3. Docker Compose**
 
 ```bash
 docker-compose up -d
 ```
 
----
+
 
 ## **4. Migrate database**
 
@@ -39,9 +39,18 @@ wp acorn migrate --allow-root
 wp acorn db:seed --allow-root
 ```
 
+# Regenerate autoload khi tạo Component / Class / Seeder:
 ```bash
 composer dump-autoload
 ```
+
+# Clear cache nếu cần:
+```bash
+wp acorn optimize
+wp acorn cache:clear
+```
+
+## **5. Install WP**
 
 http://localhost:8080/
 
