@@ -35,6 +35,11 @@ docker-compose up -d
 
 ```bash
 docker compose exec php bash
+
+cd web/app/themes/sage/
+
+composer install
+
 wp acorn migrate --allow-root
 wp acorn db:seed --allow-root
 ```
@@ -50,7 +55,7 @@ wp acorn optimize
 wp acorn cache:clear
 ```
 
-## **5. Install WP**
+## **5. Install WP & Activate Sage Theme**
 
 http://localhost:8080/
 
