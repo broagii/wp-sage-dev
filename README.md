@@ -26,7 +26,7 @@ WP_SITEURL=http://localhost:8080/wp
 ## **3. Docker Compose**
 
 ```bash
-docker-compose up -d
+docker compose up -d
 ```
 
 
