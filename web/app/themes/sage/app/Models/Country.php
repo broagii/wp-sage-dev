@@ -3,11 +3,25 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
-use Illuminate\Database\Eloquent\Concerns\HasUuids;
 
 class Country extends Model
 {
-    use HasUuids;
+    protected $table = 'countries';
+    protected $guarded = [];
+    public $timestamps = false;
 
-    protected $fillable = ['name', 'logo'];
+    public function trans()
+    {
+        return $this->hasOne(CountryTrans::class, 'country_id')->where('locale', 'vi');
+    }
+
+    public function movies()
+    {
+        return $this->belongsToMany(
+            Movie::class,
+            'movie_country',
+            'country_id',
+            'movie_id'
+        );
+    }
 }

@@ -13,23 +13,28 @@
     @php(wp_body_open())
 
     <div id="app">
-      <a class="sr-only focus:not-sr-only" href="#main">
-        {{ __('Skip to content', 'sage') }}
-      </a>
+      <div class="application">
+        <div class="application__wrap">
+          <div class="flex flex-col h-full max-w-full">
 
-      @include('sections.header')
+            @include('sections.header')
 
-      <main id="main" class="main">
-        @yield('content')
-      </main>
+            <main id="main" class="main">
+              @yield('content')
+            </main>
 
-      @hasSection('sidebar')
-        <aside class="sidebar">
-          @yield('sidebar')
-        </aside>
-      @endif
+            @hasSection('sidebar')
+              <aside class="sidebar">
+                @yield('sidebar')
+              </aside>
+            @endif
 
-      @include('sections.footer')
+            @include('sections.sidebar')
+
+            @include('sections.footer')
+          </div>
+        </div>
+      </div>
     </div>
 
     @php(do_action('get_footer'))

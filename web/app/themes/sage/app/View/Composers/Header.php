@@ -4,8 +4,6 @@ namespace App\View\Composers;
 
 use Roots\Acorn\View\Composer;
 
-use App\Models\Competition;
-
 class Header extends Composer
 {
     /**
@@ -18,10 +16,6 @@ class Header extends Composer
     ];
 
     public function with() {
-
-        // dd(Competition::all());
-        return [
-            'competitions' => Competition::all(),
-        ];
+        return [];
     }
 }
